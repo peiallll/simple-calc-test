@@ -1,0 +1,19 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.main-stuff {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6em;
+    height: 100%;
+}
+
+.main-title { font-weight: bold; }
+.subtitle { font-style: italic; }
+
+#alert-el { color: red; }
